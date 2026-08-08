@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Build a simminy track bundle (track.json / track.csv / turns.json) from a set
-of Telemetry .track layer files.
+of Telemetry .track layer files, or their binary .tb equivalents (decoded via
+tb_parser; see TB_FORMAT.md).
 
 Inputs are the per-layer folders produced by the extraction pipeline, e.g.
 
@@ -33,6 +34,8 @@ import re
 from io import StringIO
 from pathlib import Path
 
+from tb_parser import parse_tb
+
 # ── Corner detection tunables ─────────────────────────────────────────────
 RESAMPLE_STEP = 2.0     # metres between resampled racing-line points
 CURV_WINDOW = 6         # +/- samples used for the heading-rate estimate
@@ -49,9 +52,16 @@ MIN_BRAKE_GAP = 150.0     # a braking zone needs at least this much run-up
 MAX_BRAKE_LEN = 120.0
 
 
-# ── .track parsing ────────────────────────────────────────────────────────
+# ── .track / .tb parsing ──────────────────────────────────────────────────
 def parse_track(path: Path):
-    """Parse a .track file into [{dist, x, y, z, drs, sector}, ...]."""
+    """Parse a .track or .tb file into [{dist, x, y, z, drs, sector}, ...]."""
+    if path.suffix.lower() == ".tb":
+        return [
+            {"x": p.x, "z": p.z, "y": p.y, "dist": p.lap_distance,
+             "drs": int(p.drs), "sector": p.sector}
+            for p in parse_tb(path).points
+        ]
+
     lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
     hdr = None
     for i, line in enumerate(lines):
@@ -507,17 +517,19 @@ def map_key_for(stem):
 
 
 def discover(root: Path):
-    """Group every .track under `root` by map key: {key: {layer: path}}.
+    """Group every .track/.tb under `root` by map key: {key: {layer: path}}.
 
     Works whether the layers live in per-layer folders (tracks/<key>_<layer>/)
     or all together in one folder (tracks/montreal/), since the grouping keys
-    off the file stem rather than the directory name."""
+    off the file stem rather than the directory name. When the same layer
+    exists in both formats, the .track file wins."""
     groups = {}
-    for f in sorted(root.rglob("*.track")):
-        key, layer = map_key_for(f.stem)
-        if not layer:
-            continue
-        groups.setdefault(key, {})[layer] = f
+    for pattern in ("*.tb", "*.track"):    # .track second so it wins collisions
+        for f in sorted(root.rglob(pattern)):
+            key, layer = map_key_for(f.stem)
+            if not layer:
+                continue
+            groups.setdefault(key, {})[layer] = f
     return groups
 
 
@@ -537,6 +549,9 @@ def build_bundle(layer_files: dict, meta: dict, out_dir: Path, verbose=True,
     layers = {}
     for name in sorted(layer_files):
         pts = parse_track(layer_files[name])
+        if not pts:
+            log(f"  {name}: empty, skipped")
+            continue
         layers[name] = [[p["x"], p["z"]] for p in pts]
         log(f"  {name}: {len(pts)} points")
     (out_dir / "track.json").write_text(
@@ -544,6 +559,8 @@ def build_bundle(layer_files: dict, meta: dict, out_dir: Path, verbose=True,
 
     # ── geometry ──
     rl = parse_track(layer_files["racingline"])
+    if not rl:
+        raise ValueError("racingline layer is empty")
     rs = resample(rl)
     line = Line(rs)
     lap = line.lap
