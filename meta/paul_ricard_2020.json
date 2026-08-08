@@ -1,0 +1,136 @@
+{
+  "id": 1,
+  "name": "Paul Ricard",
+  "full_name": "Circuit Paul Ricard",
+  "country": "France",
+  "city": "Le Castellet",
+  "length_m": 5842,
+  "lap_record": "1:32.740",
+  "lap_record_holder": "Sebastian Vettel",
+  "lap_record_year": 2019,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1971,
+  "timezone": "Europe/Paris",
+  "straights": {
+    "wrap": {
+      "name": "Pit Straight",
+      "nickname": "Pit Straight"
+    },
+    "start": {
+      "name": "Start/Finish Straight",
+      "nickname": "Start Finish"
+    },
+    "2": {
+      "name": "Verrerie Exit Straight",
+      "nickname": "Verrerie Exit"
+    },
+    "6": {
+      "name": "Mistral Straight",
+      "nickname": "Mistral"
+    },
+    "9": {
+      "name": "Mistral Straight (Post-Chicane)",
+      "nickname": "Mistral 2"
+    },
+    "10": {
+      "name": "Signes to Beausset",
+      "nickname": "Signes Exit"
+    }
+  },
+  "landmarks": [
+    {
+      "name": "Mistral Straight",
+      "nickname": "Mistral",
+      "distance_m": 2265
+    },
+    {
+      "name": "Chicane Nord",
+      "nickname": "Chicane Nord",
+      "distance_m": 2862
+    },
+    {
+      "name": "Signes",
+      "nickname": "Signes",
+      "distance_m": 3660
+    }
+  ],
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 444,
+      "name": "Turn 1 - Verrerie",
+      "short": "T1"
+    },
+    {
+      "at_m": 560,
+      "name": "Turn 2 - Verrerie",
+      "short": "T2"
+    },
+    {
+      "at_m": 1102,
+      "name": "Turn 3",
+      "short": "T3"
+    },
+    {
+      "at_m": 1226,
+      "name": "Turn 4",
+      "short": "T4"
+    },
+    {
+      "at_m": 1350,
+      "name": "Turn 5 - Sainte-Baume",
+      "short": "T5"
+    },
+    {
+      "at_m": 1694,
+      "name": "Turn 6",
+      "short": "T6"
+    },
+    {
+      "at_m": 2772,
+      "name": "Turn 7 - Chicane Nord",
+      "short": "T7"
+    },
+    {
+      "at_m": 2862,
+      "name": "Turn 8 - Chicane Nord",
+      "short": "T8"
+    },
+    {
+      "at_m": 2950,
+      "name": "Turn 9 - Chicane Nord",
+      "short": "T9"
+    },
+    {
+      "at_m": 3660,
+      "name": "Turn 10 - Signes",
+      "short": "T10"
+    },
+    {
+      "at_m": 4268,
+      "name": "Turn 11 - Le Beausset",
+      "short": "T11"
+    },
+    {
+      "at_m": 4622,
+      "name": "Turn 12 - Bendor",
+      "short": "T12"
+    },
+    {
+      "at_m": 4816,
+      "name": "Turn 13 - Garlaban",
+      "short": "T13"
+    },
+    {
+      "at_m": 5198,
+      "name": "Turn 14 - Le Pont",
+      "short": "T14"
+    },
+    {
+      "at_m": 5318,
+      "name": "Turn 15 - Le Village",
+      "short": "T15"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": 27,
+  "name": "Imola",
+  "full_name": "Autodromo Enzo e Dino Ferrari",
+  "country": "Italy",
+  "city": "Imola",
+  "length_m": 4909,
+  "lap_record": "1:15.484",
+  "lap_record_holder": "Max Verstappen",
+  "lap_record_year": 2022,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1980,
+  "timezone": "Europe/Rome",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 930,
+      "name": "Turn 1 - Tamburello",
+      "short": "T1"
+    },
+    {
+      "at_m": 972,
+      "name": "Turn 2 - Tamburello",
+      "short": "T2"
+    },
+    {
+      "at_m": 1104,
+      "name": "Turn 3 - Villeneuve",
+      "short": "T3"
+    },
+    {
+      "at_m": 1158,
+      "name": "Turn 4 - Villeneuve",
+      "short": "T4"
+    },
+    {
+      "at_m": 1560,
+      "name": "Turn 5 - Tosa",
+      "short": "T5"
+    },
+    {
+      "at_m": 1644,
+      "name": "Turn 6 - Tosa",
+      "short": "T6"
+    },
+    {
+      "at_m": 1948,
+      "name": "Turn 7 - Piratella",
+      "short": "T7"
+    },
+    {
+      "at_m": 2376,
+      "name": "Turn 8 - Acque Minerali",
+      "short": "T8"
+    },
+    {
+      "at_m": 2538,
+      "name": "Turn 9 - Acque Minerali",
+      "short": "T9"
+    },
+    {
+      "at_m": 2932,
+      "name": "Turn 10",
+      "short": "T10"
+    },
+    {
+      "at_m": 3070,
+      "name": "Turn 11",
+      "short": "T11"
+    },
+    {
+      "at_m": 3134,
+      "name": "Turn 12 - Variante Alta",
+      "short": "T12"
+    },
+    {
+      "at_m": 3196,
+      "name": "Turn 13 - Variante Alta",
+      "short": "T13"
+    },
+    {
+      "at_m": 3580,
+      "name": "Turn 14",
+      "short": "T14"
+    },
+    {
+      "at_m": 3614,
+      "name": "Turn 15",
+      "short": "T15"
+    },
+    {
+      "at_m": 4150,
+      "name": "Turn 16 - Rivazza",
+      "short": "T16"
+    },
+    {
+      "at_m": 4198,
+      "name": "Turn 17 - Rivazza",
+      "short": "T17"
+    },
+    {
+      "at_m": 4372,
+      "name": "Turn 18 - Variante Bassa",
+      "short": "T18"
+    },
+    {
+      "at_m": 4484,
+      "name": "Turn 19 - Variante Bassa",
+      "short": "T19"
+    }
+  ]
+}

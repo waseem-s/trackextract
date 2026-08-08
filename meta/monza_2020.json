@@ -1,0 +1,73 @@
+{
+  "id": 11,
+  "name": "Monza",
+  "full_name": "Autodromo Nazionale Monza",
+  "country": "Italy",
+  "city": "Monza",
+  "length_m": 5793,
+  "lap_record": "1:21.046",
+  "lap_record_holder": "Rubens Barrichello",
+  "lap_record_year": 2004,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1950,
+  "timezone": "Europe/Rome",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 930,
+      "name": "Turn 1 - Variante del Rettifilo",
+      "short": "T1"
+    },
+    {
+      "at_m": 982,
+      "name": "Turn 2 - Variante del Rettifilo",
+      "short": "T2"
+    },
+    {
+      "at_m": 1416,
+      "name": "Turn 3 - Curva Grande",
+      "short": "T3"
+    },
+    {
+      "at_m": 2146,
+      "name": "Turn 4 - Variante della Roggia",
+      "short": "T4"
+    },
+    {
+      "at_m": 2186,
+      "name": "Turn 5 - Variante della Roggia",
+      "short": "T5"
+    },
+    {
+      "at_m": 2552,
+      "name": "Turn 6 - Curva di Lesmo",
+      "short": "T6"
+    },
+    {
+      "at_m": 2896,
+      "name": "Turn 7 - Curva di Lesmo",
+      "short": "T7"
+    },
+    {
+      "at_m": 3960,
+      "name": "Turn 8 - Variante Ascari",
+      "short": "T8"
+    },
+    {
+      "at_m": 4056,
+      "name": "Turn 9 - Variante Ascari",
+      "short": "T9"
+    },
+    {
+      "at_m": 4158,
+      "name": "Turn 10 - Variante Ascari",
+      "short": "T10"
+    },
+    {
+      "at_m": 5184,
+      "name": "Turn 11 - Parabolica",
+      "short": "T11"
+    }
+  ]
+}

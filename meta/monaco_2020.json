@@ -1,0 +1,113 @@
+{
+  "id": 5,
+  "name": "Monaco",
+  "full_name": "Circuit de Monaco",
+  "country": "Monaco",
+  "city": "Monte Carlo",
+  "length_m": 3337,
+  "lap_record": "1:12.909",
+  "lap_record_holder": "Lewis Hamilton",
+  "lap_record_year": 2021,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1950,
+  "timezone": "Europe/Monaco",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 228,
+      "name": "Turn 1 - Sainte Devote",
+      "short": "T1"
+    },
+    {
+      "at_m": 606,
+      "name": "Turn 2 - Massenet",
+      "short": "T2"
+    },
+    {
+      "at_m": 820,
+      "name": "Turn 3 - Casino",
+      "short": "T3"
+    },
+    {
+      "at_m": 902,
+      "name": "Turn 4 - Mirabeau Haute",
+      "short": "T4"
+    },
+    {
+      "at_m": 1142,
+      "name": "Turn 5 - Grand Hotel Hairpin",
+      "short": "T5"
+    },
+    {
+      "at_m": 1186,
+      "name": "Turn 6 - Grand Hotel Hairpin",
+      "short": "T6"
+    },
+    {
+      "at_m": 1268,
+      "name": "Turn 7 - Mirabeau Bas",
+      "short": "T7"
+    },
+    {
+      "at_m": 1348,
+      "name": "Turn 8 - Portier",
+      "short": "T8"
+    },
+    {
+      "at_m": 1438,
+      "name": "Turn 9 - Tunnel",
+      "short": "T9"
+    },
+    {
+      "at_m": 1726,
+      "name": "Turn 10 - Nouvelle Chicane",
+      "short": "T10"
+    },
+    {
+      "at_m": 2094,
+      "name": "Turn 11 - Tabac",
+      "short": "T11"
+    },
+    {
+      "at_m": 2122,
+      "name": "Turn 12 - Tabac",
+      "short": "T12"
+    },
+    {
+      "at_m": 2166,
+      "name": "Turn 13 - Piscine",
+      "short": "T13"
+    },
+    {
+      "at_m": 2376,
+      "name": "Turn 14 - Piscine",
+      "short": "T14"
+    },
+    {
+      "at_m": 2586,
+      "name": "Turn 15 - La Rascasse",
+      "short": "T15"
+    },
+    {
+      "at_m": 2698,
+      "name": "Turn 16 - La Rascasse",
+      "short": "T16"
+    },
+    {
+      "at_m": 2736,
+      "name": "Turn 17 - Antony Noghes",
+      "short": "T17"
+    },
+    {
+      "at_m": 2936,
+      "name": "Turn 18 - Antony Noghes",
+      "short": "T18"
+    },
+    {
+      "at_m": 3006,
+      "name": "Turn 19",
+      "short": "T19"
+    }
+  ]
+}

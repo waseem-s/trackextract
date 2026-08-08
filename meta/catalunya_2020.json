@@ -1,0 +1,98 @@
+{
+  "id": 4,
+  "name": "Catalunya",
+  "full_name": "Circuit de Barcelona-Catalunya",
+  "country": "Spain",
+  "city": "Montmeló",
+  "length_m": 4675,
+  "lap_record": "1:18.149",
+  "lap_record_holder": "Max Verstappen",
+  "lap_record_year": 2021,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1991,
+  "timezone": "Europe/Madrid",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 830,
+      "name": "Turn 1 - Elf",
+      "short": "T1"
+    },
+    {
+      "at_m": 928,
+      "name": "Turn 2",
+      "short": "T2"
+    },
+    {
+      "at_m": 1168,
+      "name": "Turn 3 - Renault",
+      "short": "T3"
+    },
+    {
+      "at_m": 1728,
+      "name": "Turn 4 - Repsol",
+      "short": "T4"
+    },
+    {
+      "at_m": 2144,
+      "name": "Turn 5 - Seat",
+      "short": "T5"
+    },
+    {
+      "at_m": 2366,
+      "name": "Turn 6",
+      "short": "T6"
+    },
+    {
+      "at_m": 2556,
+      "name": "Turn 7 - Wurth",
+      "short": "T7"
+    },
+    {
+      "at_m": 2644,
+      "name": "Turn 8",
+      "short": "T8"
+    },
+    {
+      "at_m": 2894,
+      "name": "Turn 9 - Campsa",
+      "short": "T9"
+    },
+    {
+      "at_m": 3496,
+      "name": "Turn 10 - La Caixa",
+      "short": "T10"
+    },
+    {
+      "at_m": 3608,
+      "name": "Turn 11",
+      "short": "T11"
+    },
+    {
+      "at_m": 3776,
+      "name": "Turn 12",
+      "short": "T12"
+    },
+    {
+      "at_m": 4026,
+      "name": "Turn 13",
+      "short": "T13"
+    },
+    {
+      "at_m": 4156,
+      "name": "Turn 14",
+      "short": "T14"
+    },
+    {
+      "at_m": 4200,
+      "name": "Turn 15",
+      "short": "T15"
+    },
+    {
+      "at_m": 4366,
+      "name": "Turn 16 - New Holland",
+      "short": "T16"
+    }
+  ]
+}

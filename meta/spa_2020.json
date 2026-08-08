@@ -1,0 +1,113 @@
+{
+  "id": 10,
+  "name": "Spa",
+  "full_name": "Circuit de Spa-Francorchamps",
+  "country": "Belgium",
+  "city": "Stavelot",
+  "length_m": 7004,
+  "lap_record": "1:46.286",
+  "lap_record_holder": "Valtteri Bottas",
+  "lap_record_year": 2018,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1950,
+  "timezone": "Europe/Brussels",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 383,
+      "name": "Turn 1 - La Source",
+      "short": "T1"
+    },
+    {
+      "at_m": 1163,
+      "name": "Turn 2 - Eau Rouge",
+      "short": "T2"
+    },
+    {
+      "at_m": 1285,
+      "name": "Turn 3 - Raidillon",
+      "short": "T3"
+    },
+    {
+      "at_m": 1341,
+      "name": "Turn 4",
+      "short": "T4"
+    },
+    {
+      "at_m": 2433,
+      "name": "Turn 5 - Les Combes",
+      "short": "T5"
+    },
+    {
+      "at_m": 2511,
+      "name": "Turn 6 - Les Combes",
+      "short": "T6"
+    },
+    {
+      "at_m": 2683,
+      "name": "Turn 7 - Malmedy",
+      "short": "T7"
+    },
+    {
+      "at_m": 3073,
+      "name": "Turn 8 - Bruxelles",
+      "short": "T8"
+    },
+    {
+      "at_m": 3275,
+      "name": "Turn 9 - Speaker's Corner",
+      "short": "T9"
+    },
+    {
+      "at_m": 3815,
+      "name": "Turn 10 - Pouhon",
+      "short": "T10"
+    },
+    {
+      "at_m": 4499,
+      "name": "Turn 11 - Fagnes",
+      "short": "T11"
+    },
+    {
+      "at_m": 4671,
+      "name": "Turn 12 - Fagnes",
+      "short": "T12"
+    },
+    {
+      "at_m": 4969,
+      "name": "Turn 13 - Campus",
+      "short": "T13"
+    },
+    {
+      "at_m": 5139,
+      "name": "Turn 14 - Stavelot",
+      "short": "T14"
+    },
+    {
+      "at_m": 5413,
+      "name": "Turn 15",
+      "short": "T15"
+    },
+    {
+      "at_m": 5925,
+      "name": "Turn 16 - Curve Paul Frere",
+      "short": "T16"
+    },
+    {
+      "at_m": 6201,
+      "name": "Turn 17 - Blanchimont",
+      "short": "T17"
+    },
+    {
+      "at_m": 6743,
+      "name": "Turn 18 - Bus Stop Chicane",
+      "short": "T18"
+    },
+    {
+      "at_m": 6809,
+      "name": "Turn 19 - Bus Stop Chicane",
+      "short": "T19"
+    }
+  ]
+}

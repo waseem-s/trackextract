@@ -1,0 +1,108 @@
+{
+  "id": 7,
+  "name": "Silverstone",
+  "full_name": "Silverstone Circuit",
+  "country": "United Kingdom",
+  "city": "Silverstone",
+  "length_m": 5891,
+  "lap_record": "1:27.097",
+  "lap_record_holder": "Max Verstappen",
+  "lap_record_year": 2020,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1950,
+  "timezone": "Europe/London",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 419,
+      "name": "Turn 1 - Abbey",
+      "short": "T1"
+    },
+    {
+      "at_m": 651,
+      "name": "Turn 2 - Farm Curve",
+      "short": "T2"
+    },
+    {
+      "at_m": 923,
+      "name": "Turn 3 - Village",
+      "short": "T3"
+    },
+    {
+      "at_m": 1061,
+      "name": "Turn 4 - The Loop",
+      "short": "T4"
+    },
+    {
+      "at_m": 1267,
+      "name": "Turn 5 - Aintree",
+      "short": "T5"
+    },
+    {
+      "at_m": 2023,
+      "name": "Turn 6 - Brooklands",
+      "short": "T6"
+    },
+    {
+      "at_m": 2199,
+      "name": "Turn 7 - Luffield",
+      "short": "T7"
+    },
+    {
+      "at_m": 2505,
+      "name": "Turn 8 - Luffield",
+      "short": "T8"
+    },
+    {
+      "at_m": 2693,
+      "name": "Turn 9 - Woodcote",
+      "short": "T9"
+    },
+    {
+      "at_m": 3119,
+      "name": "Turn 10 - Copse",
+      "short": "T10"
+    },
+    {
+      "at_m": 3197,
+      "name": "Turn 11 - Maggotts",
+      "short": "T11"
+    },
+    {
+      "at_m": 3607,
+      "name": "Turn 12 - Becketts",
+      "short": "T12"
+    },
+    {
+      "at_m": 3751,
+      "name": "Turn 13 - Becketts",
+      "short": "T13"
+    },
+    {
+      "at_m": 3889,
+      "name": "Turn 14 - Chapel",
+      "short": "T14"
+    },
+    {
+      "at_m": 4045,
+      "name": "Turn 15 - Chapel",
+      "short": "T15"
+    },
+    {
+      "at_m": 5123,
+      "name": "Turn 16 - Stowe",
+      "short": "T16"
+    },
+    {
+      "at_m": 5549,
+      "name": "Turn 17 - Vale",
+      "short": "T17"
+    },
+    {
+      "at_m": 5603,
+      "name": "Turn 18 - Club",
+      "short": "T18"
+    }
+  ]
+}

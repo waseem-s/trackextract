@@ -1,0 +1,3 @@
+python animate_laps.py C:\Users\Waseem\Documents\simminy\Montreal_20260307_084948.csv --racing-line C:\Users\Waseem\work\trackextract\tracks\montreal\montreal_2020_racingline.track --boundaries "C:\Users\Waseem\work\trackextract\tracks\montreal\montreal_2020_innerlimit.track" "C:\Users\Waseem\work\trackextract\tracks\montreal\montreal_2020_outerlimit.track" "C:\Users\Waseem\work\trackextract\tracks\montreal\montreal_2020_inner_boundaries.track" --lap 1
+
+python merge_tracks.py C:\Users\Waseem\work\trackextract\tracks\montreal --strip montreal_2020_ -o montreal.json

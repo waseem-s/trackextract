@@ -1,0 +1,108 @@
+{
+  "id": 13,
+  "name": "Suzuka",
+  "full_name": "Suzuka International Racing Course",
+  "country": "Japan",
+  "city": "Suzuka",
+  "length_m": 5807,
+  "lap_record": "1:30.983",
+  "lap_record_holder": "Lewis Hamilton",
+  "lap_record_year": 2019,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1987,
+  "timezone": "Asia/Tokyo",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 839,
+      "name": "Turn 1",
+      "short": "T1"
+    },
+    {
+      "at_m": 1089,
+      "name": "Turn 2",
+      "short": "T2"
+    },
+    {
+      "at_m": 1225,
+      "name": "Turn 3 - S Curves",
+      "short": "T3"
+    },
+    {
+      "at_m": 1391,
+      "name": "Turn 4 - S Curves",
+      "short": "T4"
+    },
+    {
+      "at_m": 1573,
+      "name": "Turn 5 - S Curves",
+      "short": "T5"
+    },
+    {
+      "at_m": 1759,
+      "name": "Turn 6 - Dunlop Curve",
+      "short": "T6"
+    },
+    {
+      "at_m": 2291,
+      "name": "Turn 7 - Degner 1",
+      "short": "T7"
+    },
+    {
+      "at_m": 2459,
+      "name": "Turn 8 - Degner 2",
+      "short": "T8"
+    },
+    {
+      "at_m": 2761,
+      "name": "Turn 9 - Hairpin",
+      "short": "T9"
+    },
+    {
+      "at_m": 2933,
+      "name": "Turn 10",
+      "short": "T10"
+    },
+    {
+      "at_m": 3185,
+      "name": "Turn 11",
+      "short": "T11"
+    },
+    {
+      "at_m": 3539,
+      "name": "Turn 12",
+      "short": "T12"
+    },
+    {
+      "at_m": 3849,
+      "name": "Turn 13 - Spoon Curve",
+      "short": "T13"
+    },
+    {
+      "at_m": 3983,
+      "name": "Turn 14 - Spoon Curve",
+      "short": "T14"
+    },
+    {
+      "at_m": 4977,
+      "name": "Turn 15 - 130R",
+      "short": "T15"
+    },
+    {
+      "at_m": 5413,
+      "name": "Turn 16 - Casio Triangle",
+      "short": "T16"
+    },
+    {
+      "at_m": 5459,
+      "name": "Turn 17 - Casio Triangle",
+      "short": "T17"
+    },
+    {
+      "at_m": 5549,
+      "name": "Turn 18",
+      "short": "T18"
+    }
+  ]
+}

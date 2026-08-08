@@ -1,0 +1,88 @@
+{
+  "id": 6,
+  "name": "Montreal",
+  "full_name": "Circuit Gilles Villeneuve",
+  "country": "Canada",
+  "city": "Montreal",
+  "length_m": 4361,
+  "lap_record": "1:13.078",
+  "lap_record_holder": "Valtteri Bottas",
+  "lap_record_year": 2019,
+  "pit_speed_limit_kph": 60,
+  "first_grand_prix": 1978,
+  "timezone": "America/Toronto",
+  "number_of_corners": 0,
+  "drs_zones": 0,
+  "corner_anchors": [
+    {
+      "at_m": 255,
+      "name": "Turn 1",
+      "short": "T1"
+    },
+    {
+      "at_m": 351,
+      "name": "Turn 2 - Virage Senna",
+      "short": "T2"
+    },
+    {
+      "at_m": 713,
+      "name": "Turn 3",
+      "short": "T3"
+    },
+    {
+      "at_m": 811,
+      "name": "Turn 4",
+      "short": "T4"
+    },
+    {
+      "at_m": 1003,
+      "name": "Turn 5",
+      "short": "T5"
+    },
+    {
+      "at_m": 1279,
+      "name": "Turn 6",
+      "short": "T6"
+    },
+    {
+      "at_m": 1349,
+      "name": "Turn 7",
+      "short": "T7"
+    },
+    {
+      "at_m": 2017,
+      "name": "Turn 8",
+      "short": "T8"
+    },
+    {
+      "at_m": 2095,
+      "name": "Turn 9",
+      "short": "T9"
+    },
+    {
+      "at_m": 2501,
+      "name": "Turn 10 - Back Straight Kink",
+      "short": "T10"
+    },
+    {
+      "at_m": 2719,
+      "name": "Turn 11 - L'Epingle",
+      "short": "T11"
+    },
+    {
+      "at_m": 2845,
+      "name": "Turn 12",
+      "short": "T12"
+    },
+    {
+      "at_m": 3917,
+      "name": "Turn 13",
+      "short": "T13"
+    },
+    {
+      "at_m": 3959,
+      "name": "Turn 14 - Wall of Champions",
+      "short": "T14"
+    }
+  ]
+}
